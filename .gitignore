@@ -114,3 +114,5 @@ doc/html
 doc/doxygen.error.log
 
 *.patch
+config.bat
+node_modules

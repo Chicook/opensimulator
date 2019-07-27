@@ -27,6 +27,10 @@
 # SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # 
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import logging
 import BaseHTTPServer
 import optparse
